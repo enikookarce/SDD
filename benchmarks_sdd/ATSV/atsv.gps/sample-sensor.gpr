@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="sample-sensor">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="ch"/>
+        <node id="s"/>
+        <edge from="ch" to="ch"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch" to="ch"><attr name="label"><string>del:idle</string></attr></edge>
+        <edge from="ch" to="ch"><attr name="label"><string>new:sampled</string></attr></edge>
+        <edge from="s" to="s"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="s" to="ch"><attr name="label"><string>feeds</string></attr></edge>
+    </graph>
+</gxl>

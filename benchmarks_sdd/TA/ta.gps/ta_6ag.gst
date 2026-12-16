@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="graph" edgeids="false" edgemode="directed" id="ta_6ag">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="s0"/>
+        <node id="s1"/>
+        <node id="s2"/>
+        <node id="s3"/>
+        <node id="s4"/>
+        <node id="a0"/>
+        <node id="it0"/>
+        <node id="a1"/>
+        <node id="it1"/>
+        <node id="a2"/>
+        <node id="it2"/>
+        <node id="a3"/>
+        <node id="it3"/>
+        <node id="a4"/>
+        <node id="it4"/>
+        <node id="a5"/>
+        <node id="it5"/>
+        <edge from="s0" to="s0"><attr name="label"><string>BookingSlot</string></attr></edge>
+        <edge from="s0" to="s0"><attr name="label"><string>Flight</string></attr></edge>
+        <edge from="s0" to="s0"><attr name="label"><string>free</string></attr></edge>
+        <edge from="s1" to="s1"><attr name="label"><string>BookingSlot</string></attr></edge>
+        <edge from="s1" to="s1"><attr name="label"><string>Hotel</string></attr></edge>
+        <edge from="s1" to="s1"><attr name="label"><string>free</string></attr></edge>
+        <edge from="s2" to="s2"><attr name="label"><string>BookingSlot</string></attr></edge>
+        <edge from="s2" to="s2"><attr name="label"><string>Flight</string></attr></edge>
+        <edge from="s2" to="s2"><attr name="label"><string>free</string></attr></edge>
+        <edge from="s3" to="s3"><attr name="label"><string>BookingSlot</string></attr></edge>
+        <edge from="s3" to="s3"><attr name="label"><string>Hotel</string></attr></edge>
+        <edge from="s3" to="s3"><attr name="label"><string>free</string></attr></edge>
+        <edge from="s4" to="s4"><attr name="label"><string>BookingSlot</string></attr></edge>
+        <edge from="s4" to="s4"><attr name="label"><string>Flight</string></attr></edge>
+        <edge from="s4" to="s4"><attr name="label"><string>free</string></attr></edge>
+        <edge from="a0" to="a0"><attr name="label"><string>Agent</string></attr></edge>
+        <edge from="a0" to="a0"><attr name="label"><string>searching</string></attr></edge>
+        <edge from="it0" to="it0"><attr name="label"><string>Itinerary</string></attr></edge>
+        <edge from="a0" to="it0"><attr name="label"><string>builds</string></attr></edge>
+        <edge from="a0" to="s0"><attr name="label"><string>leg1</string></attr></edge>
+        <edge from="a0" to="s1"><attr name="label"><string>leg2</string></attr></edge>
+        <edge from="a1" to="a1"><attr name="label"><string>Agent</string></attr></edge>
+        <edge from="a1" to="a1"><attr name="label"><string>searching</string></attr></edge>
+        <edge from="it1" to="it1"><attr name="label"><string>Itinerary</string></attr></edge>
+        <edge from="a1" to="it1"><attr name="label"><string>builds</string></attr></edge>
+        <edge from="a1" to="s1"><attr name="label"><string>leg1</string></attr></edge>
+        <edge from="a1" to="s0"><attr name="label"><string>leg2</string></attr></edge>
+        <edge from="a2" to="a2"><attr name="label"><string>Agent</string></attr></edge>
+        <edge from="a2" to="a2"><attr name="label"><string>searching</string></attr></edge>
+        <edge from="it2" to="it2"><attr name="label"><string>Itinerary</string></attr></edge>
+        <edge from="a2" to="it2"><attr name="label"><string>builds</string></attr></edge>
+        <edge from="a2" to="s1"><attr name="label"><string>leg1</string></attr></edge>
+        <edge from="a2" to="s2"><attr name="label"><string>leg2</string></attr></edge>
+        <edge from="a3" to="a3"><attr name="label"><string>Agent</string></attr></edge>
+        <edge from="a3" to="a3"><attr name="label"><string>searching</string></attr></edge>
+        <edge from="it3" to="it3"><attr name="label"><string>Itinerary</string></attr></edge>
+        <edge from="a3" to="it3"><attr name="label"><string>builds</string></attr></edge>
+        <edge from="a3" to="s2"><attr name="label"><string>leg1</string></attr></edge>
+        <edge from="a3" to="s3"><attr name="label"><string>leg2</string></attr></edge>
+        <edge from="a4" to="a4"><attr name="label"><string>Agent</string></attr></edge>
+        <edge from="a4" to="a4"><attr name="label"><string>searching</string></attr></edge>
+        <edge from="it4" to="it4"><attr name="label"><string>Itinerary</string></attr></edge>
+        <edge from="a4" to="it4"><attr name="label"><string>builds</string></attr></edge>
+        <edge from="a4" to="s3"><attr name="label"><string>leg1</string></attr></edge>
+        <edge from="a4" to="s1"><attr name="label"><string>leg2</string></attr></edge>
+        <edge from="a5" to="a5"><attr name="label"><string>Agent</string></attr></edge>
+        <edge from="a5" to="a5"><attr name="label"><string>searching</string></attr></edge>
+        <edge from="it5" to="it5"><attr name="label"><string>Itinerary</string></attr></edge>
+        <edge from="a5" to="it5"><attr name="label"><string>builds</string></attr></edge>
+        <edge from="a5" to="s3"><attr name="label"><string>leg1</string></attr></edge>
+        <edge from="a5" to="s4"><attr name="label"><string>leg2</string></attr></edge>
+    </graph>
+</gxl>

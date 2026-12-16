@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="init-proc">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="p"/>
+        <edge from="p" to="p"><attr name="label"><string>Process</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>del:idle</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>new:active</string></attr></edge>
+    </graph>
+</gxl>

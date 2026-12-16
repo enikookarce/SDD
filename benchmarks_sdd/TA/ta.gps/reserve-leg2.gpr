@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="reserve-leg2">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="a"/>
+        <node id="b2"/>
+        <edge from="a" to="a"><attr name="label"><string>Agent</string></attr></edge>
+        <edge from="a" to="a"><attr name="label"><string>del:heldLeg1</string></attr></edge>
+        <edge from="a" to="a"><attr name="label"><string>new:booking</string></attr></edge>
+        <edge from="b2" to="b2"><attr name="label"><string>BookingSlot</string></attr></edge>
+        <edge from="b2" to="b2"><attr name="label"><string>del:free</string></attr></edge>
+        <edge from="b2" to="b2"><attr name="label"><string>new:busy</string></attr></edge>
+        <edge from="a" to="b2"><attr name="label"><string>leg2</string></attr></edge>
+        <edge from="a" to="b2"><attr name="label"><string>new:hold</string></attr></edge>
+    </graph>
+</gxl>

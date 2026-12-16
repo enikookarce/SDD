@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="go-hungry">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="p"/>
+        <edge from="p" to="p"><attr name="label"><string>Phil</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>del:think</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>new:hungry</string></attr></edge>
+    </graph>
+</gxl>
