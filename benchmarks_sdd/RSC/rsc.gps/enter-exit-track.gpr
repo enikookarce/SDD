@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="enter-exit-track">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="tr"/>
+        <node id="seg1"/>
+        <node id="seg2"/>
+        <edge from="tr" to="tr"><attr name="label"><string>Train</string></attr></edge>
+        <edge from="tr" to="tr"><attr name="label"><string>del:onSwitch</string></attr></edge>
+        <edge from="tr" to="tr"><attr name="label"><string>new:exiting</string></attr></edge>
+        <edge from="seg1" to="seg1"><attr name="label"><string>Track</string></attr></edge>
+        <edge from="seg1" to="seg1"><attr name="label"><string>del:busy</string></attr></edge>
+        <edge from="seg1" to="seg1"><attr name="label"><string>new:free</string></attr></edge>
+        <edge from="seg2" to="seg2"><attr name="label"><string>Track</string></attr></edge>
+        <edge from="seg2" to="seg2"><attr name="label"><string>del:free</string></attr></edge>
+        <edge from="seg2" to="seg2"><attr name="label"><string>new:busy</string></attr></edge>
+        <edge from="tr" to="seg1"><attr name="label"><string>entrySeg</string></attr></edge>
+        <edge from="tr" to="seg1"><attr name="label"><string>del:hold</string></attr></edge>
+        <edge from="tr" to="seg2"><attr name="label"><string>exitSeg</string></attr></edge>
+        <edge from="tr" to="seg2"><attr name="label"><string>new:hold</string></attr></edge>
+    </graph>
+</gxl>

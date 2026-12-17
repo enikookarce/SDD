@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="graph" edgeids="false" edgemode="directed" id="atsv_8ch">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="act0"/>
+        <node id="sr0"/>
+        <node id="sr1"/>
+        <node id="sr2"/>
+        <node id="sr3"/>
+        <node id="sr4"/>
+        <node id="sr5"/>
+        <node id="ch0"/>
+        <node id="sen0"/>
+        <node id="ch1"/>
+        <node id="sen1"/>
+        <node id="ch2"/>
+        <node id="sen2"/>
+        <node id="ch3"/>
+        <node id="sen3"/>
+        <node id="ch4"/>
+        <node id="sen4"/>
+        <node id="ch5"/>
+        <node id="sen5"/>
+        <node id="ch6"/>
+        <node id="sen6"/>
+        <node id="ch7"/>
+        <node id="sen7"/>
+        <edge from="act0" to="act0"><attr name="label"><string>Actuator</string></attr></edge>
+        <edge from="sr0" to="sr0"><attr name="label"><string>SyncRes</string></attr></edge>
+        <edge from="sr0" to="sr0"><attr name="label"><string>DataBus</string></attr></edge>
+        <edge from="sr0" to="sr0"><attr name="label"><string>free</string></attr></edge>
+        <edge from="sr1" to="sr1"><attr name="label"><string>SyncRes</string></attr></edge>
+        <edge from="sr1" to="sr1"><attr name="label"><string>VoterLatch</string></attr></edge>
+        <edge from="sr1" to="sr1"><attr name="label"><string>free</string></attr></edge>
+        <edge from="sr2" to="sr2"><attr name="label"><string>SyncRes</string></attr></edge>
+        <edge from="sr2" to="sr2"><attr name="label"><string>DataBus</string></attr></edge>
+        <edge from="sr2" to="sr2"><attr name="label"><string>free</string></attr></edge>
+        <edge from="sr3" to="sr3"><attr name="label"><string>SyncRes</string></attr></edge>
+        <edge from="sr3" to="sr3"><attr name="label"><string>VoterLatch</string></attr></edge>
+        <edge from="sr3" to="sr3"><attr name="label"><string>free</string></attr></edge>
+        <edge from="sr4" to="sr4"><attr name="label"><string>SyncRes</string></attr></edge>
+        <edge from="sr4" to="sr4"><attr name="label"><string>DataBus</string></attr></edge>
+        <edge from="sr4" to="sr4"><attr name="label"><string>free</string></attr></edge>
+        <edge from="sr5" to="sr5"><attr name="label"><string>SyncRes</string></attr></edge>
+        <edge from="sr5" to="sr5"><attr name="label"><string>VoterLatch</string></attr></edge>
+        <edge from="sr5" to="sr5"><attr name="label"><string>free</string></attr></edge>
+        <edge from="ch0" to="ch0"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch0" to="ch0"><attr name="label"><string>idle</string></attr></edge>
+        <edge from="sen0" to="sen0"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="sen0" to="ch0"><attr name="label"><string>feeds</string></attr></edge>
+        <edge from="ch0" to="act0"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="ch0" to="sr0"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch0" to="sr1"><attr name="label"><string>secondarySync</string></attr></edge>
+        <edge from="ch1" to="ch1"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch1" to="ch1"><attr name="label"><string>idle</string></attr></edge>
+        <edge from="sen1" to="sen1"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="sen1" to="ch1"><attr name="label"><string>feeds</string></attr></edge>
+        <edge from="ch1" to="act0"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="ch1" to="sr1"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch1" to="sr0"><attr name="label"><string>secondarySync</string></attr></edge>
+        <edge from="ch2" to="ch2"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch2" to="ch2"><attr name="label"><string>idle</string></attr></edge>
+        <edge from="sen2" to="sen2"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="sen2" to="ch2"><attr name="label"><string>feeds</string></attr></edge>
+        <edge from="ch2" to="act0"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="ch2" to="sr1"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch2" to="sr2"><attr name="label"><string>secondarySync</string></attr></edge>
+        <edge from="ch3" to="ch3"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch3" to="ch3"><attr name="label"><string>idle</string></attr></edge>
+        <edge from="sen3" to="sen3"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="sen3" to="ch3"><attr name="label"><string>feeds</string></attr></edge>
+        <edge from="ch3" to="act0"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="ch3" to="sr2"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch3" to="sr3"><attr name="label"><string>secondarySync</string></attr></edge>
+        <edge from="ch4" to="ch4"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch4" to="ch4"><attr name="label"><string>idle</string></attr></edge>
+        <edge from="sen4" to="sen4"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="sen4" to="ch4"><attr name="label"><string>feeds</string></attr></edge>
+        <edge from="ch4" to="act0"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="ch4" to="sr3"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch4" to="sr1"><attr name="label"><string>secondarySync</string></attr></edge>
+        <edge from="ch5" to="ch5"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch5" to="ch5"><attr name="label"><string>idle</string></attr></edge>
+        <edge from="sen5" to="sen5"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="sen5" to="ch5"><attr name="label"><string>feeds</string></attr></edge>
+        <edge from="ch5" to="act0"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="ch5" to="sr3"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch5" to="sr4"><attr name="label"><string>secondarySync</string></attr></edge>
+        <edge from="ch6" to="ch6"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch6" to="ch6"><attr name="label"><string>idle</string></attr></edge>
+        <edge from="sen6" to="sen6"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="sen6" to="ch6"><attr name="label"><string>feeds</string></attr></edge>
+        <edge from="ch6" to="act0"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="ch6" to="sr4"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch6" to="sr3"><attr name="label"><string>secondarySync</string></attr></edge>
+        <edge from="ch7" to="ch7"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch7" to="ch7"><attr name="label"><string>idle</string></attr></edge>
+        <edge from="sen7" to="sen7"><attr name="label"><string>Sensor</string></attr></edge>
+        <edge from="sen7" to="ch7"><attr name="label"><string>feeds</string></attr></edge>
+        <edge from="ch7" to="act0"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="ch7" to="sr4"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch7" to="sr5"><attr name="label"><string>secondarySync</string></attr></edge>
+    </graph>
+</gxl>

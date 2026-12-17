@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="send-frame">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="p"/>
+        <node id="c1"/>
+        <edge from="p" to="p"><attr name="label"><string>Peer</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>del:ready</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>new:inFlight</string></attr></edge>
+        <edge from="c1" to="c1"><attr name="label"><string>ChanSlot</string></attr></edge>
+        <edge from="c1" to="c1"><attr name="label"><string>del:free</string></attr></edge>
+        <edge from="c1" to="c1"><attr name="label"><string>new:busy</string></attr></edge>
+        <edge from="p" to="c1"><attr name="label"><string>outChan</string></attr></edge>
+        <edge from="p" to="c1"><attr name="label"><string>new:hold</string></attr></edge>
+    </graph>
+</gxl>

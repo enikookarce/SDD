@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="lock-stage1">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="p"/>
+        <node id="t1"/>
+        <edge from="p" to="p"><attr name="label"><string>Packet</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>del:parsing</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>new:stage1Held</string></attr></edge>
+        <edge from="t1" to="t1"><attr name="label"><string>TableLock</string></attr></edge>
+        <edge from="t1" to="t1"><attr name="label"><string>del:free</string></attr></edge>
+        <edge from="t1" to="t1"><attr name="label"><string>new:busy</string></attr></edge>
+        <edge from="p" to="t1"><attr name="label"><string>stage1</string></attr></edge>
+        <edge from="p" to="t1"><attr name="label"><string>new:hold</string></attr></edge>
+    </graph>
+</gxl>

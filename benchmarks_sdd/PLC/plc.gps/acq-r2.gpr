@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="acq-r2">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="p"/>
+        <node id="r2"/>
+        <edge from="p" to="p"><attr name="label"><string>Process</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>del:hasR1</string></attr></edge>
+        <edge from="p" to="p"><attr name="label"><string>new:hasR2</string></attr></edge>
+        <edge from="r2" to="r2"><attr name="label"><string>OSRes</string></attr></edge>
+        <edge from="r2" to="r2"><attr name="label"><string>del:free</string></attr></edge>
+        <edge from="r2" to="r2"><attr name="label"><string>new:busy</string></attr></edge>
+        <edge from="p" to="r2"><attr name="label"><string>need2</string></attr></edge>
+        <edge from="p" to="r2"><attr name="label"><string>new:hold</string></attr></edge>
+    </graph>
+</gxl>

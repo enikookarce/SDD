@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gxl xmlns="http://www.gupro.de/GXL/gxl-1.0.dtd">
+    <graph role="rule" edgeids="false" edgemode="directed" id="vote-actuate">
+        <attr name="$version"><string>curly</string></attr>
+        <node id="ch"/>
+        <node id="b"/>
+        <node id="v"/>
+        <node id="act"/>
+        <edge from="ch" to="ch"><attr name="label"><string>Channel</string></attr></edge>
+        <edge from="ch" to="ch"><attr name="label"><string>del:voting</string></attr></edge>
+        <edge from="ch" to="ch"><attr name="label"><string>new:actuated</string></attr></edge>
+        <edge from="act" to="act"><attr name="label"><string>Actuator</string></attr></edge>
+        <edge from="ch" to="act"><attr name="label"><string>drives</string></attr></edge>
+        <edge from="b" to="b"><attr name="label"><string>SyncRes</string></attr></edge>
+        <edge from="b" to="b"><attr name="label"><string>del:busy</string></attr></edge>
+        <edge from="b" to="b"><attr name="label"><string>new:free</string></attr></edge>
+        <edge from="v" to="v"><attr name="label"><string>SyncRes</string></attr></edge>
+        <edge from="v" to="v"><attr name="label"><string>del:busy</string></attr></edge>
+        <edge from="v" to="v"><attr name="label"><string>new:free</string></attr></edge>
+        <edge from="ch" to="b"><attr name="label"><string>primarySync</string></attr></edge>
+        <edge from="ch" to="b"><attr name="label"><string>del:hold</string></attr></edge>
+        <edge from="ch" to="v"><attr name="label"><string>secondarySync</string></attr></edge>
+        <edge from="ch" to="v"><attr name="label"><string>del:hold</string></attr></edge>
+    </graph>
+</gxl>
